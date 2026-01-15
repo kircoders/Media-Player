@@ -1,0 +1,7 @@
+Run BAT file- backend: .\scripts\run_backend.bat
+Run BAT file- frontend: .\scripts\run_frontend.bat
+
+General command to run backend: uvicorn main:app
+Change port: uvicorn api:app --port 9000
+
+General command to run frontend: python frontend.py
